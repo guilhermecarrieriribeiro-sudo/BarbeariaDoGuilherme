@@ -1,0 +1,21 @@
+h1{
+    color: rgb(110, 1, 253);
+    background-color: rgb(60, 66, 64);
+}
+body{
+    
+    background-color: rgb(43, 44, 44);
+    text-align: center;
+}
+img{
+    width: 800px;
+}
+footer{
+    color: rgb(98, 0, 255);
+}
+p{
+    color: rgb(255, 254, 254);
+}
+div menu {
+    display: inline;
+}
